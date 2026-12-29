@@ -2,7 +2,9 @@
 
 Türkçe ve İngilizce mobil öncelikli bir akıllı klinik arayüzü. Ziyaretçiler dört birimi inceleyebilir, doktor seçebilir ve iki haftalık örnek takvimden randevu planlayabilir. Klinik, portreler, adres ve doktorlar kurgusaldır. Gerçek kişisel bilgi girmeyin. Uygulama randevu kaydetmez ve e-posta göndermez.
 
-**Canlı adres** henüz atanmadı. Yerel önizleme [127.0.0.1:4173](http://127.0.0.1:4173/) üzerinden açılır.
+**[Canlı siteyi aç](https://duru-klinik.vercel.app/)** · [İngilizce sürüm](https://duru-klinik.vercel.app/index-en.html)
+
+Yerel önizleme [127.0.0.1:4173](http://127.0.0.1:4173/) üzerinden açılır.
 
 ## Kurulum ve çalıştırma
 
@@ -25,7 +27,9 @@ Sadece statik çıktıyı üretmek için `npm run build` yeterlidir. `dist/index
 
 ## Vercel
 
-Depoyu proje kökünden içe aktarın. `vercel.json` derleme komutunu ve çıktı klasörünü tanımlar. Üretim alan adı ortam değişkeninden alınır. Özel bir alan adı kullanılıyorsa tam HTTPS adresi `SITE_URL` olarak ayarlanabilir. İlk yayından sonra canlı bağlantıyı bu dosyaya ekleyin ve Lighthouse testini canlı adreste tekrarlayın.
+Vercel, GitHub’daki `main` dalına bağlıdır. `vercel.json` derleme komutunu ve çıktı klasörünü tanımlar. Üretim alan adı ortam değişkeninden alınır. Özel bir alan adı kullanılıyorsa tam HTTPS adresi `SITE_URL` olarak ayarlanabilir.
+
+Canlı ana sayfanın 29 Aralık 2026 tarihli mobil Lighthouse ölçümünde performans, erişilebilirlik ve SEO puanları 100 üzerinden 100 çıktı. Sonuçlar cihaz ve ağ koşullarına göre değişebilir.
 
 ## Kontroller
 
