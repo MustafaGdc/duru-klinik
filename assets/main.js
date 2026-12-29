@@ -6,7 +6,10 @@ function toggle(open){
  nav.classList.toggle('open',open)
  if(open)langs.open=false
 }
-menu.onclick=()=>toggle(!nav.classList.contains('open'))
+menu.onclick=()=>{
+ toggle(!nav.classList.contains('open'))
+ if(nav.classList.contains('open'))nav.querySelector('a').focus({preventScroll:true})
+}
 document.addEventListener('click',e=>{
  if(!langs.contains(e.target))langs.open=false
  if(!nav.contains(e.target)&&!menu.contains(e.target))toggle(false)

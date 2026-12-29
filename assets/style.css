@@ -264,3 +264,17 @@ fieldset{min-width:0}
 @media(prefers-reduced-motion:reduce){
  *,*:after,*:before{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+@media(min-width:1000px){
+ .info,.contact,.faq{grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
+ .info>section:first-child{grid-column:1/8;padding-right:36px}
+ .info>section+section{grid-column:8/13}
+ .contact>section:first-child,.faq>div:first-child{grid-column:1/6}
+ .contact>section+section,.faq>div+div{grid-column:6/13}
+}
+@media(min-width:700px) and (max-width:760px){
+ .actions .btn{padding-inline:10px}
+ .copy p{max-width:90%}
+}
+@media(max-width:699px){
+ .top nav.open{max-height:calc(100dvh - var(--header));overflow-y:auto}
+}

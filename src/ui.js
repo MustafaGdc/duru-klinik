@@ -11,7 +11,7 @@ export function components(page,lang){
  const current=units.includes(page)?'birimler':page
  const nav=['index','birimler','doktorlar','iletisim'].map(id=>`<a href="${url(id)}" ${current===id?'aria-current="'+(page===id?'page':'true')+'"':''}>${name(id)}</a>`).join('')
  const book=(i='',cls='')=>`<button class="btn primary ${cls}" data-book="${i}">${icon('calendar-days')}${t('Randevu Al','Book a Visit')}</button>`
- const language=`<details class="languages"><summary aria-label="${t('Dil seçimi','Choose language')}">${icon('globe',18)}${lang.toUpperCase()}${icon('chevron-down',15)}</summary><div><a href="${file(page,'tr')}" lang="tr" hreflang="tr">Türkçe ${t(icon('check',16),'')}</a><a href="${file(page,'en')}" lang="en" hreflang="en">English ${t('',icon('check',16))}</a></div></details>`
+ const language=`<details class="languages"><summary aria-label="${t('TR dil seçimi','EN choose language')}">${icon('globe',18)}${lang.toUpperCase()}${icon('chevron-down',15)}</summary><div><a href="${file(page,'tr')}" lang="tr" hreflang="tr">Türkçe ${t(icon('check',16),'')}</a><a href="${file(page,'en')}" lang="en" hreflang="en">English ${t('',icon('check',16))}</a></div></details>`
  const header=`<a class="skip" href="#main">${t('İçeriğe geç','Skip to content')}</a>
  <header><div class="wrap top">${brand}<nav id="nav" aria-label="${t('Ana menü','Main navigation')}">${nav}${book('','mobile-only')}</nav>
  ${language}${book(units.includes(page)?units.indexOf(page):'','top-book')}<button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="${t('Menü','Menu')}">${icon('menu',26)}${icon('x',26)}</button></div></header>`

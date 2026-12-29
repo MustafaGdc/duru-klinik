@@ -23,4 +23,4 @@ http.createServer(async(req,res)=>{
     res.writeHead(404,{'Content-Type':mime['.html']})
     res.end(await readFile(path.join(root,'404.html')))
   }
-}).listen(4173,'127.0.0.1',()=>console.log('Duru Klinik http://127.0.0.1:4173'))
+}).listen(process.env.PORT||4173,'127.0.0.1',()=>console.log('Duru Klinik http://127.0.0.1:'+(process.env.PORT||4173)))
